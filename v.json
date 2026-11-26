@@ -1105,7 +1105,7 @@
     "folders": [
       {
         "id": "collections.20261114-clean2.movie-releases.vespertv-latest-digital-releases",
-        "title": "VesperTV Latest Digital Releases",
+        "title": "New Movies to Watch",
         "sources": [
           {
             "type": "movie",
@@ -1120,13 +1120,20 @@
             "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
             "provider": "addon",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.upcoming_releases",
+            "provider": "addon",
+            "genre": "None"
           }
         ],
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "focusGifUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/BF7B36C7-08C3-4CFE-984F-AAAC7D20585F.png",
+        "titleLogoUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
+        "coverImageUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
         "catalogSources": [
           {
             "type": "movie",
@@ -1139,29 +1146,7 @@
             "addonId": "aio-metadata",
             "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
             "genre": "None"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/BF7B36C7-08C3-4CFE-984F-AAAC7D20585F.png"
-      },
-      {
-        "id": "collections.20261114-clean2.movie-releases.vespertv-upcoming-releases",
-        "title": "VesperTV Upcoming Releases",
-        "sources": [
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.upcoming_releases",
-            "provider": "addon",
-            "genre": "None"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "focusGifUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/E6C9939F-E1F7-44F3-9C25-35DAE3941EFE.png",
-        "catalogSources": [
+          },
           {
             "type": "movie",
             "addonId": "aio-metadata",
@@ -1170,7 +1155,8 @@
           }
         ],
         "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/E6C9939F-E1F7-44F3-9C25-35DAE3941EFE.png"
+        "heroBackdropUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
+        "heroVideoUrl": ""
       }
     ]
   },
