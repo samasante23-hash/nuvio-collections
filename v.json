@@ -10,14 +10,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs.movie.netflix_recent_movies",
+            "catalogId": "streaming.nfx",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs.series.netflix_recent_series",
+            "catalogId": "streaming.nfx",
             "genre": "None",
             "provider": "addon"
           },
@@ -63,13 +63,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs.movie.netflix_recent_movies",
+            "catalogId": "streaming.nfx",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs.series.netflix_recent_series",
+            "catalogId": "streaming.nfx",
             "genre": "None"
           },
           {
