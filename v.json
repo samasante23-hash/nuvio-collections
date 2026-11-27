@@ -105,20 +105,6 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.disney_plus_recent_movies",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.disney_plus_recent_series",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
             "catalogId": "streaming.dnp",
             "genre": "None",
             "provider": "addon"
@@ -172,18 +158,6 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.disney_plus_recent_movies",
-            "genre": "None"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.disney_plus_recent_series",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
             "catalogId": "streaming.dnp",
             "genre": "None"
           },
@@ -226,14 +200,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.prime_video_recent_movies",
+            "catalogId": "streaming.amp",
             "provider": "addon",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.prime_video_recent_series",
+            "catalogId": "streaming.amp",
             "genre": "None",
             "provider": "addon"
           },
@@ -279,13 +253,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.prime_video_recent_movies",
+            "catalogId": "streaming.amp",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.prime_video_recent_series",
+            "catalogId": "streaming.amp",
             "genre": "None"
           },
           {
@@ -321,14 +295,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.apple_tv_plus_recent_movies",
+            "catalogId": "streaming.atp",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.apple_tv_plus_recent_series",
+            "catalogId": "streaming.atp",
             "genre": "None",
             "provider": "addon"
           },
@@ -374,13 +348,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.apple_tv_plus_recent_movies",
+            "catalogId": "streaming.atp",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.apple_tv_plus_recent_series",
+            "catalogId": "streaming.atp",
             "genre": "None"
           },
           {
@@ -416,14 +390,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.hbo_max_recent_movies",
+            "catalogId": "streaming.hbm",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.hbo_max_recent_series",
+            "catalogId": "streaming.hbm",
             "genre": "None",
             "provider": "addon"
           },
@@ -469,13 +443,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.hbo_max_recent_movies",
+            "catalogId": "streaming.hbm",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.hbo_max_recent_series",
+            "catalogId": "streaming.hbm",
             "genre": "None"
           },
           {
@@ -511,14 +485,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.hulu_recent_movies",
+            "catalogId": "streaming.hlu",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.hulu_recent_series",
+            "catalogId": "streaming.hlu",
             "genre": "None",
             "provider": "addon"
           },
@@ -564,13 +538,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.hulu_recent_movies",
+            "catalogId": "streaming.hlu",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.hulu_recent_series",
+            "catalogId": "streaming.hlu",
             "genre": "None"
           },
           {
@@ -606,14 +580,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.paramount_plus_recent_movies",
+            "catalogId": "streaming.pmp",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.paramount_plus_recent_series",
+            "catalogId": "streaming.pmp",
             "genre": "None",
             "provider": "addon"
           },
@@ -659,13 +633,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.paramount_plus_recent_movies",
+            "catalogId": "streaming.pmp",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.paramount_plus_recent_series",
+            "catalogId": "streaming.pmp",
             "genre": "None"
           },
           {
@@ -701,14 +675,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.peacock_recent_movies",
+            "catalogId": "streaming.pcp",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.peacock_recent_series",
+            "catalogId": "streaming.pcp",
             "genre": "None",
             "provider": "addon"
           },
@@ -754,13 +728,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.peacock_recent_movies",
+            "catalogId": "streaming.pcp",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.peacock_recent_series",
+            "catalogId": "streaming.pcp",
             "genre": "None"
           },
           {
