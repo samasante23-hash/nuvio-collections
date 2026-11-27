@@ -1084,7 +1084,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_streaming_releases",
+            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
             "provider": "addon",
             "genre": "None"
           },
@@ -1098,7 +1098,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.upcoming_releases",
+            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
             "provider": "addon",
             "genre": "None"
           }
@@ -1112,7 +1112,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_streaming_releases",
+            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
             "genre": "None"
           },
           {
@@ -1124,7 +1124,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.upcoming_releases",
+            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
             "genre": "None"
           }
         ],
