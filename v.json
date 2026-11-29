@@ -10,7 +10,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.nfx",
+            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -63,7 +63,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.nfx",
+            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
             "genre": "None"
           },
           {
