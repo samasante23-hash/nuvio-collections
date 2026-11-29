@@ -112,7 +112,7 @@
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.dnp",
+            "catalogId": "tmdb.discover.series.samtv-disney-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -164,7 +164,7 @@
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.dnp",
+            "catalogId": "tmdb.discover.series.samtv-disney-recent-released",
             "genre": "None"
           },
           {
@@ -200,14 +200,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.amp",
+            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
             "provider": "addon",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.amp",
+            "catalogId": "tmdb.discover.series.samtv-prime-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -253,13 +253,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.amp",
+            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.amp",
+            "catalogId": "tmdb.discover.series.samtv-prime-recent-released",
             "genre": "None"
           },
           {
@@ -295,14 +295,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.atp",
+            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.atp",
+            "catalogId": "tmdb.discover.series.samtv-apple-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -348,13 +348,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.atp",
+            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.atp",
+            "catalogId": "tmdb.discover.series.samtv-apple-recent-released",
             "genre": "None"
           },
           {
@@ -390,14 +390,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hbm",
+            "catalogId": "tmdb.discover.movie.samtv-max-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hbm",
+            "catalogId": "tmdb.discover.series.samtv-max-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -443,13 +443,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hbm",
+            "catalogId": "tmdb.discover.movie.samtv-max-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hbm",
+            "catalogId": "tmdb.discover.series.samtv-max-recent-released",
             "genre": "None"
           },
           {
@@ -485,14 +485,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hlu",
+            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hlu",
+            "catalogId": "tmdb.discover.series.samtv-hulu-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -538,13 +538,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hlu",
+            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.hlu",
+            "catalogId": "tmdb.discover.series.samtv-hulu-recent-released",
             "genre": "None"
           },
           {
@@ -580,14 +580,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.paramount_plus_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.paramount_plus_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-paramount-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -633,13 +633,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.paramount_plus_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.paramount_plus_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-paramount-recent-released",
             "genre": "None"
           },
           {
@@ -675,14 +675,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.peacock_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-peacock-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.peacock_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-peacock-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -728,13 +728,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.peacock_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-peacock-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.peacock_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-peacock-recent-released",
             "genre": "None"
           },
           {
@@ -770,14 +770,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.crv",
+            "catalogId": "tmdb.discover.movie.samtv-crave-recent-released",
             "provider": "addon",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.crv",
+            "catalogId": "tmdb.discover.series.samtv-crave-recent-released",
             "provider": "addon",
             "genre": "None"
           }
@@ -791,13 +791,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.crv",
+            "catalogId": "tmdb.discover.movie.samtv-crave-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.crv",
+            "catalogId": "tmdb.discover.series.samtv-crave-recent-released",
             "genre": "None"
           }
         ],
@@ -810,7 +810,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.sst",
+            "catalogId": "tmdb.discover.movie.samtv-skyshowtime-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -854,7 +854,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "streaming.sst",
+            "catalogId": "tmdb.discover.movie.samtv-skyshowtime-recent-released",
             "genre": "None"
           },
           {
@@ -902,14 +902,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.mgm_plus_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-mgm-recent-released",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.mgm_plus_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-mgm-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -946,13 +946,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.mgm_plus_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-mgm-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.mgm_plus_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-mgm-recent-released",
             "genre": "None"
           },
           {
@@ -1036,14 +1036,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.tubi_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-tubi-recent-released",
             "provider": "addon",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.tubi_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-tubi-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -1052,13 +1052,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.tubi_recent_movies",
+            "catalogId": "tmdb.discover.movie.samtv-tubi-recent-released",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.series.tubi_recent_series",
+            "catalogId": "tmdb.discover.series.samtv-tubi-recent-released",
             "genre": "None"
           }
         ],
