@@ -22,13 +22,6 @@
             "provider": "addon"
           },
           {
-            "type": "series",
-            "addonId": "aiostreams",
-            "catalogId": "52ce3b0.netflix-podcasts-preview",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-netflix-popular",
@@ -53,6 +46,13 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-netflix-top",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aiostreams",
+            "catalogId": "52ce3b0.netflix-podcasts-preview",
             "genre": "None",
             "provider": "addon"
           }
@@ -80,12 +80,6 @@
             "genre": "None"
           },
           {
-            "type": "series",
-            "addonId": "aiostreams",
-            "catalogId": "52ce3b0.netflix-podcasts-preview",
-            "genre": "None"
-          },
-          {
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-netflix-popular",
@@ -107,6 +101,12 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-netflix-top",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aiostreams",
+            "catalogId": "52ce3b0.netflix-podcasts-preview",
             "genre": "None"
           }
         ]
