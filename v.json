@@ -10,14 +10,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_recent_merged.movie.netflix_recent_merged_movies",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_recent_merged.series.netflix_recent_merged_series",
             "genre": "None",
             "provider": "addon"
           },
@@ -70,13 +70,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_recent_merged.movie.netflix_recent_merged_movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_recent_merged.series.netflix_recent_merged_series",
             "genre": "None"
           },
           {
