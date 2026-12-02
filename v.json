@@ -10,20 +10,6 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_netflix_tudum_recent.movie.netflix_tudum_recent_movie",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_netflix_tudum_recent.series.netflix_tudum_recent_series",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-netflix-popular",
             "genre": "None",
             "provider": "addon"
@@ -67,18 +53,6 @@
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/netflix.jpg",
         "catalogSources": [
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_netflix_tudum_recent.movie.netflix_tudum_recent_movie",
-            "genre": "None"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_netflix_tudum_recent.series.netflix_tudum_recent_series",
-            "genre": "None"
-          },
           {
             "type": "movie",
             "addonId": "aio-metadata",
