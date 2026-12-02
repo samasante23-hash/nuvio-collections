@@ -10,6 +10,20 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-netflix-popular",
             "genre": "None",
             "provider": "addon"
@@ -53,6 +67,18 @@
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/netflix.jpg",
         "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "genre": "None"
+          },
           {
             "type": "movie",
             "addonId": "aio-metadata",
