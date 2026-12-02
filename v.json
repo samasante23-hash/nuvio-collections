@@ -10,14 +10,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_tudum_recent.movie.netflix_tudum_recent_movie",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_tudum_recent.series.netflix_tudum_recent_series",
             "genre": "None",
             "provider": "addon"
           },
@@ -70,13 +70,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_tudum_recent.movie.netflix_tudum_recent_movie",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-netflix-recent-released",
+            "catalogId": "custom.com_sam_netflix_tudum_recent.series.netflix_tudum_recent_series",
             "genre": "None"
           },
           {
