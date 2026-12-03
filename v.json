@@ -1121,8 +1121,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://screenanarchy.com/assets_c/2023/02/Shudder_Clouds-thumb-860xauto-88665.jpg",
-        "heroBackdropUrl": "https://screenanarchy.com/assets_c/2023/02/Shudder_Clouds-thumb-860xauto-88665.jpg"
+        "coverImageUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
+        "heroBackdropUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
+        "titleLogoUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg"
       }
     ]
   },
