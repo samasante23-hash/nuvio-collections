@@ -1120,7 +1120,9 @@
             "catalogId": "tmdb.discover.series.shudder.mphpqo91",
             "genre": "None"
           }
-        ]
+        ],
+        "coverImageUrl": "https://screenanarchy.com/assets_c/2023/02/Shudder_Clouds-thumb-860xauto-88665.jpg",
+        "heroBackdropUrl": "https://screenanarchy.com/assets_c/2023/02/Shudder_Clouds-thumb-860xauto-88665.jpg"
       }
     ]
   },
