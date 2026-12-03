@@ -1094,7 +1094,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.streaming_shudder_99_21.mofpwoue",
+            "catalogId": "custom.com_sam_shudder_stream_dates.movie.shudder_recent_movies",
             "genre": "None",
             "provider": "addon"
           },
@@ -1114,7 +1114,7 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.streaming_shudder_99_21.mofpwoue",
+            "catalogId": "custom.com_sam_shudder_stream_dates.movie.shudder_recent_movies",
             "genre": "None"
           },
           {
