@@ -814,7 +814,8 @@
             "genre": "None"
           }
         ],
-        "focusGifUrl": "https://images.squarespace-cdn.com/content/v1/58a89931be6594a0841bca85/1580415074538-EQ2LUV5NJB86UVKEWRYQ/Crave-Logo-AppIcon-Animation.gif"
+        "focusGifUrl": "https://images.squarespace-cdn.com/content/v1/58a89931be6594a0841bca85/1580415074538-EQ2LUV5NJB86UVKEWRYQ/Crave-Logo-AppIcon-Animation.gif",
+        "heroBackdropUrl": "https://bellmedia-images.imgix.net/lede/wp-content/uploads/2021/06/crave-logo-white-2025.png?fit=fill&fill=151A2E&w=1920&h=1080&fm=png&q=90"
       },
       {
         "id": "collections.20261114-clean2.streaming.skyshowtime",
@@ -906,7 +907,8 @@
         "focusGifEnabled": true,
         "coverImageUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
         "titleLogoUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
-        "focusGifUrl": "https://media.giphy.com/media/TrkeEo38E8wBTMWsHH/giphy.gif"
+        "focusGifUrl": "https://media.giphy.com/media/TrkeEo38E8wBTMWsHH/giphy.gif",
+        "heroBackdropUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png"
       },
       {
         "id": "collections.20261114-clean2.streaming.mgmplus",
@@ -998,7 +1000,8 @@
         "focusGifEnabled": true,
         "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/d490e713.webp",
         "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/27431cd7.webp",
-        "focusGifUrl": "https://64.media.tumblr.com/9f43b185411e18d71444c9a5a5a79632/5d68ae94e9917470-70/s500x750/0871e87c17045759735ef64c26703c71b585bfb0.gifv"
+        "focusGifUrl": "https://64.media.tumblr.com/9f43b185411e18d71444c9a5a5a79632/5d68ae94e9917470-70/s500x750/0871e87c17045759735ef64c26703c71b585bfb0.gifv",
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.backdrop.webp?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.lifetime",
@@ -1123,7 +1126,7 @@
         ],
         "coverImageUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
         "heroBackdropUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
-        "titleLogoUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg"
+        "titleLogoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shudder-logo-flat.png"
       }
     ]
   },
