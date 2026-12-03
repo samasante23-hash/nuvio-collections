@@ -1083,6 +1083,44 @@
         "titleLogoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tubi_logo_2024.svg/960px-Tubi_logo_2024.svg.png",
         "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/tubi-hero-2026.png",
         "heroVideoUrl": ""
+      },
+      {
+        "id": "collections.20261114-clean2.streaming.shudder",
+        "title": "Shudder",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_shudder_99_21.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.shudder.mphpqo91",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_shudder_99_21.mofpwoue",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.shudder.mphpqo91",
+            "genre": "None"
+          }
+        ]
       }
     ]
   },
