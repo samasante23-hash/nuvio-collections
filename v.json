@@ -1109,7 +1109,7 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "catalogSources": [
           {
             "type": "movie",
@@ -1126,6 +1126,7 @@
         ],
         "coverImageUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
         "heroBackdropUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/shudder-focus.gif",
         "titleLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Shudder-logo-flat.png"
       }
     ]
