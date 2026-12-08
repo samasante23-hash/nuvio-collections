@@ -1,0 +1,169 @@
+[
+  {
+    "id": "collections.samiam.kids",
+    "title": "Kids TV",
+    "folders": [
+      {
+        "id": "collections.samiam.kids.kids-movies",
+        "title": "Kids Movies",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-new-kids-movies",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-new-kids-movies",
+            "genre": "None"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": "\ud83c\udfac",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-movies.png",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-movies.gif"
+      },
+      {
+        "id": "collections.samiam.kids.kids-shows",
+        "title": "Kids Shows",
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.kids_shows.mofuc6ev",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.kids_shows.mofuc6ev",
+            "genre": "None"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": "\ud83d\udcfa",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-shows.png",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-shows.gif"
+      },
+      {
+        "id": "collections.samiam.kids.family-movies",
+        "title": "Family Movies",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-family-popular",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-family-top",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-family-popular",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-family-top",
+            "genre": "None"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": "\ud83c\udf7f",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-movies.png",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-movies.gif"
+      },
+      {
+        "id": "collections.samiam.kids.family-shows",
+        "title": "Family Shows",
+        "sources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-popular",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-top",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-popular",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-top",
+            "genre": "None"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": "\u2b50",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-shows.png",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-shows.gif"
+      },
+      {
+        "id": "collections.samiam.kids.disney-plus-family",
+        "title": "Disney+ Family",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
+            "genre": "None"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": "\u2728",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/disney-plus-family.png",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/disney-plus-family.gif"
+      }
+    ]
+  }
+]
