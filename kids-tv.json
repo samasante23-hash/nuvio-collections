@@ -13,6 +13,27 @@
             "catalogId": "tmdb.discover.movie.samtv-new-kids-movies",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-popular",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-top",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-animation",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -21,11 +42,29 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-new-kids-movies",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-popular",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-top",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-animation",
+            "genre": "None"
           }
         ],
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
-        "coverEmoji": "\ud83c\udfac",
+        "coverEmoji": "🎬",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-movies.png",
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-movies.gif"
@@ -52,7 +91,7 @@
         ],
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
-        "coverEmoji": "\ud83d\udcfa",
+        "coverEmoji": "📺",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-shows.png",
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/kids-shows.gif"
@@ -92,7 +131,7 @@
         ],
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
-        "coverEmoji": "\ud83c\udf7f",
+        "coverEmoji": "🍿",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-movies.png",
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-movies.gif"
@@ -132,7 +171,7 @@
         ],
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
-        "coverEmoji": "\u2b50",
+        "coverEmoji": "⭐",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-shows.png",
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/family-shows.gif"
@@ -159,10 +198,34 @@
         ],
         "tileShape": "LANDSCAPE",
         "hideTitle": true,
-        "coverEmoji": "\u2728",
+        "coverEmoji": "✨",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/disney-plus-family.png",
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/kids-tv/kids-art/disney-plus-family.gif"
+      },
+      {
+        "id": "collections.samiam.kids.pixar",
+        "title": "Pixar",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "⭐",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-pixar",
+            "genre": "None"
+          }
+        ],
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-pixar",
+            "genre": "None",
+            "provider": "addon"
+          }
+        ]
       }
     ]
   }
