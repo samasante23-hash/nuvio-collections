@@ -103,14 +103,14 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-family-popular",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-popular",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-family-top",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-top",
             "genre": "None",
             "provider": "addon"
           }
@@ -119,13 +119,13 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-family-popular",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-popular",
             "genre": "None"
           },
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-family-top",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-top",
             "genre": "None"
           }
         ],
