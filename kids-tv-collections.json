@@ -24,13 +24,6 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-kids-movies-top",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-kids-movies-animation",
             "genre": "None",
             "provider": "addon"
@@ -47,12 +40,6 @@
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-kids-movies-popular",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-kids-movies-top",
             "genre": "None"
           },
           {
@@ -98,7 +85,7 @@
       },
       {
         "id": "collections.samiam.kids.family-movies",
-        "title": "Family Movies",
+        "title": "Family Movie Night",
         "sources": [
           {
             "type": "movie",
@@ -186,6 +173,13 @@
             "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-disney-favourites",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -193,6 +187,12 @@
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-disney-favourites",
             "genre": "None"
           }
         ],
