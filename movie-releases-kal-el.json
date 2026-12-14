@@ -31,7 +31,7 @@
         ],
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
-        "focusGifUrl": "",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-gold-projector-focus.gif",
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-gold-cover.webp",
         "catalogSources": [
           {
@@ -53,7 +53,7 @@
             "genre": "None"
           }
         ],
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-gold-hero.webp",
         "heroVideoUrl": ""
       }
