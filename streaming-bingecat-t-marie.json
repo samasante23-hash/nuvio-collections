@@ -64,7 +64,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.netflix.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/netflix.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -170,7 +170,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.disney_plus.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/disney-plus.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -270,7 +270,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.prime_video.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/prime-video.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -364,7 +364,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.apple_tv_plus.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/apple-tv.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -472,7 +472,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hbo_max.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hbo-max.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -592,7 +592,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hulu.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hulu.webp",
         "catalogSources": [
           {
             "type": "series",
@@ -698,7 +698,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.paramount_plus.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/paramount-plus.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -806,7 +806,7 @@
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.peacock.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.backdrop.webp?v=10",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/peacock.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -896,7 +896,8 @@
             "genre": "None"
           }
         ],
-        "focusGifUrl": "https://i.imgur.com/0DRFL1i.gif"
+        "focusGifUrl": "https://i.imgur.com/0DRFL1i.gif",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/crave-wide-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.skyshowtime",
@@ -989,7 +990,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-landscape.png",
         "titleLogoUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-focus-v2.gif",
-        "heroBackdropUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-wide-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.mgmplus",
@@ -1082,7 +1083,7 @@
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.mgm_plus.webp?v=10",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.logo.webp?v=10",
         "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-original-frames-slower.gif",
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.backdrop.webp?v=10"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-lion-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.lifetime",
