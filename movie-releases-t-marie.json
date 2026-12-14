@@ -1,0 +1,62 @@
+[
+  {
+    "id": "collections.20261114-clean2.movie-releases",
+    "title": "Movie Releases",
+    "folders": [
+      {
+        "id": "collections.20261114-clean2.movie-releases.vespertv-latest-digital-releases",
+        "title": "New Movies to Watch",
+        "sources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
+            "provider": "addon",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
+            "provider": "addon",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
+            "provider": "addon",
+            "genre": "None"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "focusGifUrl": "",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-blue-cover.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
+            "genre": "None"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-blue-hero.webp",
+        "heroVideoUrl": ""
+      }
+    ]
+  }
+]
