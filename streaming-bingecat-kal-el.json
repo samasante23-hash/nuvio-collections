@@ -60,7 +60,7 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/netflix-focus-red-wordmark.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/netflix-original-n-intro.gif",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.netflix.webp?v=10",
         "focusGifEnabled": true,
@@ -987,9 +987,9 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "focusGifEnabled": true,
-        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-landscape.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-clean-card.webp",
         "titleLogoUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
-        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-focus-v2.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-clean-focus.gif",
         "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-wide-hero.webp"
       },
       {
