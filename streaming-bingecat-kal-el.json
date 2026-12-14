@@ -60,7 +60,7 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.focus.gif?v=7",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/netflix-focus-red-wordmark.gif",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.netflix.webp?v=10",
         "focusGifEnabled": true,
@@ -169,7 +169,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.disney_plus.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -214,7 +214,8 @@
             "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.prime-video",
@@ -268,7 +269,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.prime_video.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -307,7 +308,8 @@
             "catalogId": "tmdb.discover.series.samtv-prime-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.apple-tvplus",
@@ -361,7 +363,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.apple_tv_plus.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -400,7 +402,8 @@
             "catalogId": "tmdb.discover.series.samtv-apple-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.hbo-max",
@@ -468,7 +471,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hbo_max.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -519,7 +522,8 @@
             "catalogId": "tmdb.discover.series.streaming_hbo_max_1899_1.mofpwoue",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.hulu",
@@ -587,7 +591,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hulu.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -638,7 +642,8 @@
             "catalogId": "tmdb.discover.series.streaming_hulu_15_7.mofpwoue",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.paramountplus",
@@ -692,7 +697,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.paramount_plus.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -731,7 +736,8 @@
             "catalogId": "tmdb.discover.series.samtv-paramount-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.peacock",
@@ -799,7 +805,7 @@
         "coverEmoji": "🎬",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.logo.webp?v=10",
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.peacock.webp?v=10",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.backdrop.webp?v=10",
         "catalogSources": [
           {
@@ -850,7 +856,8 @@
             "catalogId": "tmdb.discover.series.streaming_peacock_386_387_6.mofpwoue",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.crave",
@@ -874,7 +881,7 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverImageUrl": "https://www.cornergas.com/wp-content/uploads/2019/09/Untitled-design.png",
-        "focusGifEnabled": false,
+        "focusGifEnabled": true,
         "catalogSources": [
           {
             "type": "movie",
@@ -888,7 +895,8 @@
             "catalogId": "tmdb.discover.series.samtv-crave-recent-released",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://i.imgur.com/0DRFL1i.gif"
       },
       {
         "id": "collections.20261114-clean2.streaming.skyshowtime",
@@ -1073,7 +1081,7 @@
         "focusGifEnabled": true,
         "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.mgm_plus.webp?v=10",
         "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.logo.webp?v=10",
-        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-focus-slower.gif",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-original-frames-slower.gif",
         "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.backdrop.webp?v=10"
       },
       {
