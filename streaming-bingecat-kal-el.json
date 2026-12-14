@@ -1091,8 +1091,8 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
+            "addonId": "",
+            "catalogId": "aicat_list_154425",
             "provider": "addon",
             "genre": "None"
           },
@@ -1107,8 +1107,8 @@
         "catalogSources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
+            "addonId": "",
+            "catalogId": "aicat_list_154425",
             "genre": "None"
           },
           {
