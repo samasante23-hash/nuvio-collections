@@ -1098,8 +1098,8 @@
           },
           {
             "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lifetime_recent_series.mwz3i3vf",
+            "addonId": "",
+            "catalogId": "aicat_tmdb_discovery_99673",
             "genre": "None",
             "provider": "addon"
           }
@@ -1113,8 +1113,8 @@
           },
           {
             "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lifetime_recent_series.mwz3i3vf",
+            "addonId": "",
+            "catalogId": "aicat_tmdb_discovery_99673",
             "genre": "None"
           }
         ],
