@@ -8,6 +8,13 @@
         "title": "Netflix",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_netflix_recent_merged.movie.netflix_recent_merged_movies",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "custom.com_sam_netflix_recent_merged.series.netflix_recent_merged_series",
@@ -46,13 +53,6 @@
             "type": "series",
             "addonId": "aiostreams",
             "catalogId": "52ce3b0.netflix-podcasts-preview",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_netflix_recent_merged.movie.netflix_recent_merged_movies",
             "genre": "None",
             "provider": "addon"
           }
@@ -115,6 +115,13 @@
         "title": "Disney+",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-disney-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-disney-recent-released",
@@ -146,13 +153,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-disney-top",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-disney-recent-released",
             "genre": "None",
             "provider": "addon"
           },
@@ -222,6 +222,13 @@
         "title": "Prime Video",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
+            "provider": "addon",
+            "genre": "None"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-prime-recent-released",
@@ -255,13 +262,6 @@
             "catalogId": "tmdb.discover.series.samtv-prime-top",
             "genre": "None",
             "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
-            "provider": "addon",
-            "genre": "None"
           }
         ],
         "hideTitle": false,
@@ -316,6 +316,13 @@
         "title": "Apple TV+",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-apple-recent-released",
@@ -347,13 +354,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-apple-top",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -410,6 +410,13 @@
         "title": "HBO Max",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-max-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-max-recent-released",
@@ -455,13 +462,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.streaming_hbo_max_1899_1.mofpwoue",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-max-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -530,6 +530,13 @@
         "title": "Hulu",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-hulu-recent-released",
@@ -575,13 +582,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.streaming_hulu_15_7.mofpwoue",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -650,6 +650,13 @@
         "title": "Paramount+",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-paramount-recent-released",
@@ -681,13 +688,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-paramount-top",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -744,6 +744,13 @@
         "title": "Peacock",
         "sources": [
           {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-peacock-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-peacock-recent-released",
@@ -789,13 +796,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.streaming_peacock_386_387_6.mofpwoue",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-peacock-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -999,6 +999,20 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-mgm-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-mgm-recent-released",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.kalel-mgm-popular",
             "genre": "None",
             "provider": "addon"
@@ -1021,20 +1035,6 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.kalel-mgm-top",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-mgm-recent-released",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-mgm-recent-released",
             "genre": "None",
             "provider": "addon"
           }
@@ -1174,16 +1174,16 @@
         "title": "Shudder",
         "sources": [
           {
-            "type": "series",
+            "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.shudder.mphpqo91",
+            "catalogId": "custom.com_sam_shudder_stream_dates.movie.shudder_recent_movies",
             "genre": "None",
             "provider": "addon"
           },
           {
-            "type": "movie",
+            "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_shudder_stream_dates.movie.shudder_recent_movies",
+            "catalogId": "tmdb.discover.series.shudder.mphpqo91",
             "genre": "None",
             "provider": "addon"
           }
