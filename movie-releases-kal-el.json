@@ -9,22 +9,15 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17261222",
             "provider": "addon",
             "genre": "None"
           },
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
-            "provider": "addon",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17261221",
             "provider": "addon",
             "genre": "None"
           }
