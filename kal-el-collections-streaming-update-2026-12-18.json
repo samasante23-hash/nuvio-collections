@@ -22,6 +22,13 @@
             "provider": "addon"
           },
           {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_netflix_returning_series.series.netflix_returning_series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-netflix-popular",
@@ -60,10 +67,9 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://i.pinimg.com/originals/bb/74/04/bb74046420c4c992b8cabc6e667abe40.gif",
-        "heroVideoUrl": "https://i.pinimg.com/originals/bb/74/04/bb74046420c4c992b8cabc6e667abe40.gif",
-        "titleLogoUrl": "https://i.postimg.cc/7LbyMFCs/Netflix_white.png",
-        "coverImageUrl": "https://i.postimg.cc/7LbyMFCs/Netflix_white.png",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/netflix-original-n-intro.gif",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.netflix.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/netflix.jpg",
         "catalogSources": [
@@ -77,6 +83,12 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "custom.com_sam_netflix_recent_merged.series.netflix_recent_merged_series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_netflix_returning_series.series.netflix_returning_series",
             "genre": "None"
           },
           {
@@ -118,14 +130,21 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-disney-recent-released",
+            "catalogId": "custom.com_sam_disney_official.movie.disney-recent-movies",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-disney-recent-released",
+            "catalogId": "custom.com_sam_disney_official.series.disney-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_disney_official.series.disney-returning-series",
             "genre": "None",
             "provider": "addon"
           },
@@ -154,6 +173,13 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-disney-top",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
             "genre": "None",
             "provider": "addon"
           }
@@ -161,23 +187,27 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/disney-plus.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/disney-plus.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/disney-plus.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.disney_plus.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/disney-plus.jpg",
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-disney-recent-released",
+            "catalogId": "custom.com_sam_disney_official.movie.disney-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-disney-recent-released",
+            "catalogId": "custom.com_sam_disney_official.series.disney-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_disney_official.series.disney-returning-series",
             "genre": "None"
           },
           {
@@ -203,8 +233,15 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-disney-top",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-disney-kids-family-movies",
+            "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.prime-video",
@@ -213,14 +250,21 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
-            "provider": "addon",
-            "genre": "None"
+            "catalogId": "custom.com_sam_prime_official.movie.prime-recent-movies",
+            "genre": "None",
+            "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-prime-recent-released",
+            "catalogId": "custom.com_sam_prime_official.series.prime-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_prime_official.series.prime-returning-series",
             "genre": "None",
             "provider": "addon"
           },
@@ -256,23 +300,27 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/prime-video.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/prime-video.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/prime-video.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.prime_video.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/prime-video.jpg",
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-prime-recent-released",
+            "catalogId": "custom.com_sam_prime_official.movie.prime-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-prime-recent-released",
+            "catalogId": "custom.com_sam_prime_official.series.prime-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_prime_official.series.prime-returning-series",
             "genre": "None"
           },
           {
@@ -299,7 +347,8 @@
             "catalogId": "tmdb.discover.series.samtv-prime-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.apple-tvplus",
@@ -308,14 +357,21 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
+            "catalogId": "custom.com_sam_apple_official.movie.apple-recent-movies",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-apple-recent-released",
+            "catalogId": "custom.com_sam_apple_official.series.apple-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_apple_official.series.apple-returning-series",
             "genre": "None",
             "provider": "addon"
           },
@@ -351,23 +407,27 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/apple-tv.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/apple-tv.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/apple-tv.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.apple_tv_plus.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/apple-tv.jpg",
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-apple-recent-released",
+            "catalogId": "custom.com_sam_apple_official.movie.apple-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-apple-recent-released",
+            "catalogId": "custom.com_sam_apple_official.series.apple-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_apple_official.series.apple-returning-series",
             "genre": "None"
           },
           {
@@ -394,7 +454,8 @@
             "catalogId": "tmdb.discover.series.samtv-apple-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.hbo-max",
@@ -441,15 +502,27 @@
             "catalogId": "tmdb.discover.series.samtv-max-top",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_hbo_max_1899_1.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_hbo_max_1899_1.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/hbo-max.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/hbo-max.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/hbo-max.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hbo_max.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hbo-max.jpg",
         "catalogSources": [
@@ -488,8 +561,21 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-max-top",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_hbo_max_1899_1.mofpwoue",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_hbo_max_1899_1.mofpwoue",
+            "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.hulu",
@@ -498,14 +584,21 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
+            "catalogId": "custom.com_sam_hulu_official.movie.hulu-recent-movies",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-hulu-recent-released",
+            "catalogId": "custom.com_sam_hulu_official.series.hulu-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_hulu_official.series.hulu-returning-series",
             "genre": "None",
             "provider": "addon"
           },
@@ -534,6 +627,20 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-hulu-top",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_hulu_15_7.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_hulu_15_7.mofpwoue",
             "genre": "None",
             "provider": "addon"
           }
@@ -541,23 +648,27 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/hulu.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/hulu.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/hulu.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.hulu.webp?v=10",
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hulu.jpg",
+        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/hulu.webp",
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-hulu-recent-released",
+            "catalogId": "custom.com_sam_hulu_official.movie.hulu-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-hulu-recent-released",
+            "catalogId": "custom.com_sam_hulu_official.series.hulu-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_hulu_official.series.hulu-returning-series",
             "genre": "None"
           },
           {
@@ -583,8 +694,21 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-hulu-top",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_hulu_15_7.mofpwoue",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_hulu_15_7.mofpwoue",
+            "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.paramountplus",
@@ -593,14 +717,21 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
+            "catalogId": "custom.com_sam_paramount_official.movie.paramount-recent-movies",
             "genre": "None",
             "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-paramount-recent-released",
+            "catalogId": "custom.com_sam_paramount_official.series.paramount-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_paramount_official.series.paramount-returning-series",
             "genre": "None",
             "provider": "addon"
           },
@@ -636,23 +767,27 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/paramount-plus.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/paramount-plus.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/paramount-plus.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.paramount_plus.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/paramount-plus.jpg",
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-paramount-recent-released",
+            "catalogId": "custom.com_sam_paramount_official.movie.paramount-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-paramount-recent-released",
+            "catalogId": "custom.com_sam_paramount_official.series.paramount-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_paramount_official.series.paramount-returning-series",
             "genre": "None"
           },
           {
@@ -679,7 +814,8 @@
             "catalogId": "tmdb.discover.series.samtv-paramount-top",
             "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.focus.gif?v=7"
       },
       {
         "id": "collections.20261114-clean2.streaming.peacock",
@@ -726,15 +862,27 @@
             "catalogId": "tmdb.discover.series.samtv-peacock-top",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_peacock_386_387_6.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_peacock_386_387_6.mofpwoue",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/focused/peacock.gif",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/title/peacock.png",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/cover/peacock.png",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.logo.webp?v=10",
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.peacock.webp?v=10",
         "focusGifEnabled": true,
         "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/luckynumb3rs/stremio-perfect-setup/collections/streaming/backdrop/peacock.jpg",
         "catalogSources": [
@@ -773,8 +921,21 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-peacock-top",
             "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming_peacock_386_387_6.mofpwoue",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming_peacock_386_387_6.mofpwoue",
+            "genre": "None"
           }
-        ]
+        ],
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/peacock-focus-color-sweep.gif"
       },
       {
         "id": "collections.20261114-clean2.streaming.crave",
@@ -783,39 +944,51 @@
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-crave-recent-released",
-            "provider": "addon",
-            "genre": "None"
+            "catalogId": "custom.com_sam_crave_official.movie.crave-recent-movies",
+            "genre": "None",
+            "provider": "addon"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-crave-recent-released",
-            "provider": "addon",
-            "genre": "None"
+            "catalogId": "custom.com_sam_crave_official.series.crave-recent-series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_crave_official.series.crave-returning-series",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
-        "hideTitle": false,
+        "hideTitle": true,
         "tileShape": "LANDSCAPE",
-        "titleLogoUrl": "https://bellmedia-images.imgix.net/lede/wp-content/uploads/2021/06/crave-logo-white-2025.png?fit=clip&w=480&fm=png&q=90",
-        "coverImageUrl": "https://bellmedia-images.imgix.net/lede/wp-content/uploads/2021/06/crave-logo-white-2025.png?fit=fill&fill=151A2E&w=640&h=360&fm=png&q=90",
+        "coverImageUrl": "https://www.cornergas.com/wp-content/uploads/2019/09/Untitled-design.png",
         "focusGifEnabled": true,
         "catalogSources": [
           {
             "type": "movie",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.samtv-crave-recent-released",
+            "catalogId": "custom.com_sam_crave_official.movie.crave-recent-movies",
             "genre": "None"
           },
           {
             "type": "series",
             "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.samtv-crave-recent-released",
+            "catalogId": "custom.com_sam_crave_official.series.crave-recent-series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_crave_official.series.crave-returning-series",
             "genre": "None"
           }
         ],
-        "focusGifUrl": "https://images.squarespace-cdn.com/content/v1/58a89931be6594a0841bca85/1580415074538-EQ2LUV5NJB86UVKEWRYQ/Crave-Logo-AppIcon-Animation.gif",
-        "heroBackdropUrl": "https://bellmedia-images.imgix.net/lede/wp-content/uploads/2021/06/crave-logo-white-2025.png?fit=fill&fill=151A2E&w=1920&h=1080&fm=png&q=90"
+        "focusGifUrl": "https://i.imgur.com/0DRFL1i.gif",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/crave-wide-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.skyshowtime",
@@ -834,34 +1007,6 @@
             "catalogId": "tmdb.discover.series.samtv-skyshowtime-recent-released",
             "genre": "None",
             "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-popular-movie",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-popular-series",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-top-movie",
-            "genre": "None",
-            "provider": "addon"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-top-series",
-            "genre": "None",
-            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -876,39 +1021,15 @@
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-skyshowtime-recent-released",
             "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-popular-movie",
-            "genre": "None"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-popular-series",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-top-movie",
-            "genre": "None"
-          },
-          {
-            "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "streaming.sst.kalel-top-series",
-            "genre": "None"
           }
         ],
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "focusGifEnabled": true,
-        "coverImageUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-clean-card.webp",
         "titleLogoUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png",
-        "focusGifUrl": "https://media.giphy.com/media/TrkeEo38E8wBTMWsHH/giphy.gif",
-        "heroBackdropUrl": "https://brandlogos.sgp1.digitaloceanspaces.com/png/cbi/sky-showtime-400.png"
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-clean-focus.gif",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/skyshowtime-wide-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.mgmplus",
@@ -995,13 +1116,13 @@
             "genre": "None"
           }
         ],
-        "hideTitle": true,
+        "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "focusGifEnabled": true,
-        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/d490e713.webp",
-        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/27431cd7.webp",
-        "focusGifUrl": "https://64.media.tumblr.com/9f43b185411e18d71444c9a5a5a79632/5d68ae94e9917470-70/s500x750/0871e87c17045759735ef64c26703c71b585bfb0.gifv",
-        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.backdrop.webp?v=7"
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.mgm_plus.webp?v=10",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.logo.webp?v=10",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-original-frames-slower.gif",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/mgm-plus-lion-hero.webp"
       },
       {
         "id": "collections.20261114-clean2.streaming.lifetime",
@@ -1009,15 +1130,15 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
-            "provider": "addon",
-            "genre": "None"
+            "addonId": "",
+            "catalogId": "aicat_list_154425",
+            "genre": "None",
+            "provider": "addon"
           },
           {
             "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lifetime_recent_series.mwz3i3vf",
+            "addonId": "",
+            "catalogId": "aicat_tmdb_discovery_99673",
             "genre": "None",
             "provider": "addon"
           }
@@ -1025,14 +1146,14 @@
         "catalogSources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
+            "addonId": "",
+            "catalogId": "aicat_list_154425",
             "genre": "None"
           },
           {
             "type": "series",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lifetime_recent_series.mwz3i3vf",
+            "addonId": "",
+            "catalogId": "aicat_tmdb_discovery_99673",
             "genre": "None"
           }
         ],
@@ -1053,8 +1174,8 @@
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-tubi-recent-released",
-            "provider": "addon",
-            "genre": "None"
+            "genre": "None",
+            "provider": "addon"
           },
           {
             "type": "series",
@@ -1124,10 +1245,10 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
-        "heroBackdropUrl": "https://cdn.vox-cdn.com/uploads/chorus_asset/file/19817058/Shudder_Logo_1600x1200.jpg",
-        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/shudder-focus.gif",
-        "titleLogoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Shudder-logo-flat.png"
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/spotlight/streaming_services.shudder.webp?v=10",
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.shudder.backdrop.webp?v=10",
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.focus.gif?v=7",
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.shudder.logo.webp?v=10"
       }
     ]
   },
@@ -1141,53 +1262,39 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
-            "provider": "addon",
-            "genre": "None"
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17265177",
+            "genre": "None",
+            "provider": "addon"
           },
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
-            "provider": "addon",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
-            "provider": "addon",
-            "genre": "None"
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17261221",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
-        "focusGifUrl": "",
-        "titleLogoUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
-        "coverImageUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
+        "focusGifUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-slow-reel-warm-light.gif",
+        "coverImageUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-gold-cover.webp",
         "catalogSources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.latest_streaming_releases.mwz3tkzk",
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17265177",
             "genre": "None"
           },
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "custom.com_sam_streaming_catalogs_services.movie.latest_rent_buy_releases",
-            "genre": "None"
-          },
-          {
-            "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.upcoming_releases.mwz3u7th",
+            "addonId": "",
+            "catalogId": "aicat_streamservice_17261221",
             "genre": "None"
           }
         ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://i.postimg.cc/LsZVcd6q/C6EF8E9C-AE5A-43AD-A3EC-2EDCB18D9B1A.png",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/samasante23-hash/nuvio-collections/main/assets/new-movies-gold-hero.webp",
         "heroVideoUrl": ""
       }
     ]
@@ -1292,6 +1399,13 @@
             "catalogId": "tmdb.discover.series.samtv-animation-top",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-animation",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -1317,6 +1431,12 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-animation-top",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-movies-animation",
             "genre": "None"
           }
         ],
@@ -1682,6 +1802,34 @@
             "catalogId": "tmdb.discover.series.samtv-family-top",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-popular",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-top",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-new-family-shows",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-favourites",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -1707,6 +1855,30 @@
             "type": "series",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.series.samtv-family-top",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-popular",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-kids-profile-family-top",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-new-family-shows",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.samtv-family-favourites",
             "genre": "None"
           }
         ],
@@ -1759,6 +1931,13 @@
             "catalogId": "tmdb.discover.movie.samtv-horror-top",
             "genre": "None",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.horro.mp01kcec",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -1772,6 +1951,12 @@
             "type": "movie",
             "addonId": "aio-metadata",
             "catalogId": "tmdb.discover.movie.samtv-horror-top",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.horro.mp01kcec",
             "genre": "None"
           }
         ],
@@ -2298,6 +2483,34 @@
             "catalogId": "mdblist.160000",
             "genre": "",
             "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.list.8642250.movies",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-dc-movies-latest",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.list.8642250.series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-dc-upcoming",
+            "genre": "None",
+            "provider": "addon"
           }
         ],
         "catalogSources": [
@@ -2324,6 +2537,30 @@
             "addonId": "aio-metadata",
             "catalogId": "mdblist.160000",
             "genre": ""
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.list.8642250.movies",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-dc-movies-latest",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.list.8642250.series",
+            "genre": "None"
+          },
+          {
+            "type": "movie",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.samtv-dc-upcoming",
+            "genre": "None"
           }
         ],
         "hideTitle": true,
