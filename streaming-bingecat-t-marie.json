@@ -1091,10 +1091,9 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
-            "provider": "addon",
-            "genre": "None"
+            "addonId": "com.sam.lifetime.official",
+            "catalogId": "lifetime-official-recent-movies",
+            "provider": "addon"
           },
           {
             "type": "series",
@@ -1107,9 +1106,8 @@
         "catalogSources": [
           {
             "type": "movie",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lifetime_recent_movies.mwz3hjy3",
-            "genre": "None"
+            "addonId": "com.sam.lifetime.official",
+            "catalogId": "lifetime-official-recent-movies"
           },
           {
             "type": "series",
