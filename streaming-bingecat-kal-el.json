@@ -1087,7 +1087,7 @@
       },
       {
         "id": "collections.20261114-clean2.streaming.lifetime",
-        "title": "Lifetime",
+        "title": "Lifetime (Official)",
         "sources": [
           {
             "type": "movie",
@@ -1100,6 +1100,20 @@
             "type": "series",
             "addonId": "",
             "catalogId": "aicat_tmdb_discovery_99673",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_streaming_official_returning.series.lifetime_returning_series",
+            "genre": "None",
+            "provider": "addon"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_series_lifecycle.series.lifetime_ended_series",
             "genre": "None",
             "provider": "addon"
           }
@@ -1115,6 +1129,18 @@
             "type": "series",
             "addonId": "",
             "catalogId": "aicat_tmdb_discovery_99673",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_streaming_official_returning.series.lifetime_returning_series",
+            "genre": "None"
+          },
+          {
+            "type": "series",
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_series_lifecycle.series.lifetime_ended_series",
             "genre": "None"
           }
         ],
