@@ -1091,9 +1091,10 @@
         "sources": [
           {
             "type": "movie",
-            "addonId": "com.sam.lifetime.official",
-            "catalogId": "lifetime-official-recent-movies",
-            "provider": "addon"
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_lifetime_official.movie.lifetime_official_recent_movies",
+            "provider": "addon",
+            "genre": "None"
           },
           {
             "type": "series",
@@ -1106,8 +1107,9 @@
         "catalogSources": [
           {
             "type": "movie",
-            "addonId": "com.sam.lifetime.official",
-            "catalogId": "lifetime-official-recent-movies"
+            "addonId": "aio-metadata",
+            "catalogId": "custom.com_sam_lifetime_official.movie.lifetime_official_recent_movies",
+            "genre": "None"
           },
           {
             "type": "series",
